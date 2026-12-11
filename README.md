@@ -39,6 +39,10 @@ Selecting an available session opens a demo booking form with the class details.
 
 The Email Us and Call Us buttons are placeholders. Selecting either displays a dismissible on-page notice that contact functionality is currently unavailable. No email address or phone number is configured, and the buttons do not open email or phone applications. The site does not place calls or send contact messages.
 
+## How I worked
+
+I built on my original coursework project, made edits myself and used GitHub Copilot to help with parts of the development, debugging and testing. I reviewed the suggested changes and worked through the JavaScript section by section to understand how it works.
+
 ## Testing and improvements
 
 I used feedback from testing to improve the site as I worked on it.
