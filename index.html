@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Yoga Tree, a wellness studio website demo featuring Ashtanga, Hatha, Yin and Restorative yoga, interactive class schedules and simulated bookings.">
+    <title>Yoga Tree | Wellness Studio Website Demo</title>
+    <link href="styles.css" rel="stylesheet" type="text/css">
+    <link rel="stylesheet" href="vendor/fontawesome-5.0.7/css/all.css">
+</head>
+
+<body id="top">
+    <header class="site-header">
+        <a class="site-header__brand" href="#top" aria-label="Yoga Tree home">
+            <img
+                class="site-header__image"
+                src="yoga-header-2172.webp"
+                srcset="yoga-header-480.webp 480w, yoga-header-800.webp 800w, yoga-header-1280.webp 1280w, yoga-header-2172.webp 2172w"
+                sizes="100vw"
+                alt=""
+                width="2172"
+                height="724"
+                loading="eager"
+                fetchpriority="high"
+                decoding="async"
+            >
+        </a>
+        <nav class="site-nav__inner" aria-label="Main navigation">
+            <button
+                class="site-nav__toggle"
+                id="site-nav-toggle"
+                type="button"
+                aria-label="Open main menu"
+                aria-controls="primary-navigation"
+                aria-expanded="false"
+            >
+                <i class="fas fa-bars" aria-hidden="true"></i>
+            </button>
+            <ul class="site-nav__links" id="primary-navigation">
+                <li><a href="#top">Home</a></li>
+                <li><a href="#classes">About us</a></li>
+                <li><a href="#timetable">Timetable</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li>
+                    <span class="site-nav__social-icon" role="img" aria-label="Facebook">
+                        <i class="fab fa-facebook" aria-hidden="true"></i>
+                    </span>
+                </li>
+                <li>
+                    <span class="site-nav__social-icon" role="img" aria-label="Twitter">
+                        <i class="fab fa-twitter-square" aria-hidden="true"></i>
+                    </span>
+                </li>
+                <li>
+                    <a href="#contact" class="site-nav__social" aria-label="Contact Yoga Tree">
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="content-section content-shell" id="classes" aria-labelledby="classes-title">
+            <header class="section-heading">
+                <span class="section-botanical" aria-hidden="true"><i class="fas fa-leaf"></i></span>
+                <p class="section-eyebrow">Find your practice</p>
+                <h1 class="section-title" id="classes-title">Explore Our Yoga Classes</h1>
+                <p class="section-description">Thoughtful classes for strength, balance, and a little more room to breathe.</p>
+            </header>
+
+            <div class="class-grid">
+                <a
+                    class="class-card"
+                    data-class-filter="ashtanga"
+                    aria-label="Show Ashtanga Yoga sessions"
+                    href="#timetable"
+                >
+                    <img
+                        class="class-card__image"
+                        src="ashtanga-yoga-1672.webp"
+                        srcset="ashtanga-yoga-480.webp 480w, ashtanga-yoga-960.webp 960w, ashtanga-yoga-1672.webp 1672w"
+                        sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1200px) calc((100vw - 72px) / 2), 548px"
+                        alt="Yoga student practising an energetic backbend"
+                        width="1672"
+                        height="941"
+                        loading="lazy"
+                        decoding="async"
+                    >
+                    <div class="class-card__content">
+                        <h2 class="class-card__title">Ashtanga Yoga</h2>
+                        <p class="class-card__description">
+                            A vigorous, flowing practice that synchronizes breath with a progressive sequence of postures.
+                        </p>
+                        <p class="class-card__teacher">Teacher: Sue Yan</p>
+                        <span class="class-card__action">View classes →</span>
+                    </div>
+                </a>
+
+                <a
+                    class="class-card"
+                    data-class-filter="yin"
+                    aria-label="Show Yin Yoga sessions"
+                    href="#timetable"
+                >
+                    <img
+                        class="class-card__image"
+                        src="yin-yoga-1672.webp"
+                        srcset="yin-yoga-480.webp 480w, yin-yoga-960.webp 960w, yin-yoga-1672.webp 1672w"
+                        sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1200px) calc((100vw - 72px) / 2), 548px"
+                        alt="Yoga student seated in a butterfly stretch"
+                        width="1672"
+                        height="941"
+                        loading="lazy"
+                        decoding="async"
+                    >
+                    <div class="class-card__content">
+                        <h2 class="class-card__title">Yin Yoga</h2>
+                        <p class="class-card__description">
+                            A slow, grounding practice with supported postures held for longer, inviting stillness and ease.
+                        </p>
+                        <p class="class-card__teacher">Teacher: Jenny Swan</p>
+                        <span class="class-card__action">View classes →</span>
+                    </div>
+                </a>
+
+                <a
+                    class="class-card"
+                    data-class-filter="hatha"
+                    aria-label="Show Hatha Yoga sessions"
+                    href="#timetable"
+                >
+                    <img
+                        class="class-card__image"
+                        src="hatha-yoga-1536.webp"
+                        srcset="hatha-yoga-480.webp 480w, hatha-yoga-960.webp 960w, hatha-yoga-1536.webp 1536w"
+                        sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1200px) calc((100vw - 72px) / 2), 548px"
+                        alt="Group yoga class practising tree pose"
+                        width="1536"
+                        height="864"
+                        loading="lazy"
+                        decoding="async"
+                    >
+                    <div class="class-card__content">
+                        <h2 class="class-card__title">Hatha Yoga</h2>
+                        <p class="class-card__description">
+                            A balanced practice combining breath, foundational poses, and meditation at a steady pace.
+                        </p>
+                        <p class="class-card__teacher">Teacher: Heather Smith</p>
+                        <span class="class-card__action">View classes →</span>
+                    </div>
+                </a>
+
+                <a
+                    class="class-card"
+                    data-class-filter="restorative"
+                    aria-label="Show Restorative Yoga sessions"
+                    href="#timetable"
+                >
+                    <img
+                        class="class-card__image"
+                        src="restorative-yoga-1536.webp"
+                        srcset="restorative-yoga-480.webp 480w, restorative-yoga-960.webp 960w, restorative-yoga-1536.webp 1536w"
+                        sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1200px) calc((100vw - 72px) / 2), 548px"
+                        alt="Woman reclining comfortably with cushions and a blanket"
+                        width="1536"
+                        height="864"
+                        loading="lazy"
+                        decoding="async"
+                    >
+                    <div class="class-card__content">
+                        <h2 class="class-card__title">Restorative Yoga</h2>
+                        <p class="class-card__description">
+                            A deeply restful class using gentle poses and props to support relaxation and recovery.
+                        </p>
+                        <p class="class-card__teacher">Instructor: To be announced</p>
+                        <span class="class-card__action">View classes →</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section class="content-section content-shell schedule-section" id="timetable" aria-labelledby="schedule-title">
+            <header class="section-heading">
+                <span class="section-botanical" aria-hidden="true"><i class="fas fa-leaf"></i></span>
+                <p class="section-eyebrow">Make time for you</p>
+                <h2 class="section-title" id="schedule-title">Example Class Schedule</h2>
+                <p class="section-description">Explore our example class schedule for 1–7 March 2027 and try our interactive booking demonstration.</p>
+            </header>
+
+            <div class="timetable-filters" role="group" aria-label="Filter timetable by class">
+                <button class="timetable-filter" type="button" data-filter="all" aria-pressed="true" aria-controls="ashtanga">
+                    All Classes
+                </button>
+                <button class="timetable-filter" type="button" data-filter="ashtanga" aria-pressed="false" aria-controls="ashtanga">
+                    Ashtanga
+                </button>
+                <button class="timetable-filter" type="button" data-filter="hatha" aria-pressed="false" aria-controls="ashtanga">
+                    Hatha
+                </button>
+                <button class="timetable-filter" type="button" data-filter="yin" aria-pressed="false" aria-controls="ashtanga">
+                    Yin
+                </button>
+                <button class="timetable-filter" type="button" data-filter="restorative" aria-pressed="false" aria-controls="ashtanga">
+                    Restorative
+                </button>
+            </div>
+            <div class="timetable-additional-filters">
+                <div class="timetable-select-control">
+                    <label class="timetable-select-label" for="day-filter">Filter by day</label>
+                    <select class="timetable-filter-select" id="day-filter" aria-controls="ashtanga">
+                        <option value="all">All Days</option>
+                        <option value="monday">Monday</option>
+                        <option value="tuesday">Tuesday</option>
+                        <option value="wednesday">Wednesday</option>
+                        <option value="thursday">Thursday</option>
+                        <option value="friday">Friday</option>
+                        <option value="saturday">Saturday</option>
+                        <option value="sunday">Sunday</option>
+                    </select>
+                </div>
+                <div class="timetable-select-control">
+                    <label class="timetable-select-label" for="availability-filter">Filter by availability</label>
+                    <select class="timetable-filter-select" id="availability-filter" aria-controls="ashtanga">
+                        <option value="all">All Availability</option>
+                        <option value="available">Spaces Available Only</option>
+                    </select>
+                </div>
+                <button class="timetable-reset" id="reset-filters" type="button">Reset Filters</button>
+            </div>
+            <p class="timetable-filter-status" id="filter-status" aria-live="polite" aria-atomic="true">
+                Showing all sessions
+            </p>
+            <p class="timetable-empty" id="filter-empty" aria-live="polite" hidden>
+                No sessions match those filters. Try another day or class, or reset the filters.
+            </p>
+
+            <div class="timetable-scroll" tabindex="0" aria-label="Scrollable class timetable">
+                <table id="ashtanga" class="timetable-table">
+                    <caption>Weekly Class Schedule</caption>
+                    <colgroup>
+                        <col class="timetable-column--class">
+                        <col class="timetable-column--status">
+                        <col class="timetable-column--date">
+                        <col class="timetable-column--time">
+                        <col class="timetable-column--booking">
+                    </colgroup>
+                    <thead>
+                        <tr>
+                            <th scope="col">Class</th>
+                            <th scope="col">Booking Status</th>
+                            <th scope="col">Day &amp; Date</th>
+                            <th scope="col">Time</th>
+                            <th scope="col">Booking</th>
+                        </tr>
+                    </thead>
+                    <tbody id="timetable-body"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="content-section content-shell contact-section" id="contact" aria-labelledby="contact-title">
+            <header class="section-heading">
+                <span class="section-botanical" aria-hidden="true"><i class="fas fa-leaf"></i></span>
+                <p class="section-eyebrow">Get in touch</p>
+                <h2 class="section-title" id="contact-title">Begin Your Yoga Journey</h2>
+                <p class="section-description">Yoga Tree is a demonstration website. Contact functionality is simulated and does not reach a real business.</p>
+            </header>
+            <div class="contact-actions">
+                <button class="contact-button" type="button">
+                    <i class="fas fa-envelope" aria-hidden="true"></i>
+                    Email Us
+                </button>
+                <button class="contact-button" type="button">
+                    <i class="fas fa-phone" aria-hidden="true"></i>
+                    Call Us
+                </button>
+            </div>
+            <div class="contact-feedback" id="contact-feedback" role="status" aria-live="polite" hidden>
+                <span>Demonstration notice: email and phone actions are simulated; no real contact is made.</span>
+                <button class="contact-feedback__dismiss" id="contact-feedback-dismiss" type="button" aria-label="Dismiss contact message">
+                    Dismiss
+                </button>
+            </div>
+            <p class="contact-note">
+                We&apos;re here to help you find the right class for your yoga journey.
+            </p>
+        </section>
+    </main>
+
+    <dialog
+        class="booking-dialog"
+        id="booking-dialog"
+        aria-labelledby="booking-dialog-title"
+        aria-describedby="booking-dialog-summary booking-demo-notice"
+    >
+        <div class="booking-dialog__content">
+            <button class="booking-dialog__close" id="booking-dialog-close" type="button" aria-label="Close booking form">
+                <span aria-hidden="true">&times;</span>
+            </button>
+            <h2 class="booking-dialog__title" id="booking-dialog-title">Book Your Class</h2>
+            <dl class="booking-dialog__summary" id="booking-dialog-summary" aria-label="Selected class details">
+                <div>
+                    <dt>Class</dt>
+                    <dd id="booking-class-name"></dd>
+                </div>
+                <div>
+                    <dt>Experience level</dt>
+                    <dd id="booking-class-level"></dd>
+                </div>
+                <div>
+                    <dt>Date</dt>
+                    <dd id="booking-class-date"></dd>
+                </div>
+                <div>
+                    <dt>Time</dt>
+                    <dd id="booking-class-time"></dd>
+                </div>
+            </dl>
+            <form class="booking-form" id="booking-form" method="dialog" novalidate>
+                <div class="booking-form__field">
+                    <label for="booking-full-name">Full name</label>
+                    <input
+                        id="booking-full-name"
+                        name="fullName"
+                        type="text"
+                        autocomplete="name"
+                        aria-describedby="booking-full-name-error"
+                        aria-invalid="false"
+                        required
+                    >
+                    <p class="booking-form__error" id="booking-full-name-error" aria-live="polite" aria-atomic="true" hidden></p>
+                </div>
+                <div class="booking-form__field">
+                    <label for="booking-email">Email address</label>
+                    <input
+                        id="booking-email"
+                        name="email"
+                        type="email"
+                        autocomplete="email"
+                        aria-describedby="booking-email-error"
+                        aria-invalid="false"
+                        required
+                    >
+                    <p class="booking-form__error" id="booking-email-error" aria-live="polite" aria-atomic="true" hidden></p>
+                </div>
+                <div class="booking-form__field">
+                    <label for="booking-phone">Phone number (optional)</label>
+                    <input id="booking-phone" name="phone" type="tel" autocomplete="tel">
+                </div>
+                <button class="booking-form__confirm" type="submit">Confirm Booking</button>
+                <p class="booking-form__notice" id="booking-demo-notice">
+                    This is a demonstration only. No real booking will be made, and your details will not be sent or stored.
+                </p>
+            </form>
+            <section
+                class="booking-confirmation"
+                id="booking-confirmation"
+                role="status"
+                aria-labelledby="booking-confirmation-title"
+                aria-live="polite"
+                aria-atomic="true"
+                hidden
+            >
+                <span class="booking-confirmation__icon" aria-hidden="true">
+                    <i class="fas fa-check"></i>
+                </span>
+                <h3 class="booking-confirmation__title" id="booking-confirmation-title">Demo Booking Complete!!</h3>
+                <p class="booking-confirmation__message" id="booking-confirmation-message">
+                    You&apos;re one step closer to your yoga journey. Here are your selected class details.
+                </p>
+                <dl class="booking-confirmation__details">
+                    <div>
+                        <dt>Class</dt>
+                        <dd id="booking-confirmation-class"></dd>
+                    </div>
+                    <div>
+                        <dt>Date</dt>
+                        <dd id="booking-confirmation-date"></dd>
+                    </div>
+                    <div>
+                        <dt>Time</dt>
+                        <dd id="booking-confirmation-time"></dd>
+                    </div>
+                </dl>
+                <p class="booking-form__notice" id="booking-confirmation-notice">
+                    Demonstration only. No actual reservation has been made and your details have not been sent or stored.
+                </p>
+                <button class="booking-form__confirm booking-confirmation__back" id="booking-back-to-schedule" type="button">
+                    Back to Class Schedule
+                </button>
+            </section>
+        </div>
+    </dialog>
+
+    <footer class="site-footer">
+        <div class="site-footer__inner">
+            <div class="site-footer__identity">
+                <a class="site-footer__brand" href="#top">
+                    <img
+                        class="site-footer__logo"
+                        src="yoga-tree-footer-160.webp"
+                        srcset="yoga-tree-footer-80.webp 80w, yoga-tree-footer-160.webp 160w"
+                        sizes="80px"
+                        alt=""
+                        width="160"
+                        height="135"
+                        loading="lazy"
+                        decoding="async"
+                    >
+                    <span>Yoga Tree</span>
+                </a>
+                <p class="site-footer__tagline">Find balance. Build strength. Reconnect with yourself.</p>
+            </div>
+            <nav class="site-footer__navigation" aria-label="Footer navigation">
+                <h2 class="site-footer__heading">Quick links</h2>
+                <ul class="site-footer__links">
+                    <li><a href="#top">Home</a></li>
+                    <li><a href="#classes">Our Classes</a></li>
+                    <li><a href="#timetable">Class Schedule</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </nav>
+            <div class="site-footer__social">
+                <h2 class="site-footer__heading">Connect With Us</h2>
+                <div class="site-footer__social-icons" role="group" aria-label="Social media icons">
+                    <span class="site-footer__social-icon" role="img" aria-label="Facebook">
+                        <i class="fab fa-facebook" aria-hidden="true"></i>
+                    </span>
+                    <span class="site-footer__social-icon" role="img" aria-label="Instagram">
+                        <i class="fab fa-instagram" aria-hidden="true"></i>
+                    </span>
+                </div>
+              <p class="site-footer__social-note">Social icons for demo purposes only.</p>
+            </div>
+        </div>
+        <p class="site-footer__copyright">&copy; 2026 Yoga Tree</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
