@@ -39,6 +39,15 @@ Selecting an available session opens a demo booking form with the class details.
 
 The Email Us and Call Us buttons are placeholders. Selecting either displays a dismissible on-page notice that contact functionality is currently unavailable. No email address or phone number is configured, and the buttons do not open email or phone applications. The site does not place calls or send contact messages.
 
+## Testing and improvements
+
+I used feedback from testing to improve the site as I worked on it.
+
+- The timetable originally referred to “this week”, although it showed example dates. I changed the wording to make the example week clear. I also corrected a nested paragraph in the timetable description. The targeted Playwright retest passed.
+- I improved colour contrast and keyboard focus behaviour using the accessibility testing feedback, then checked the changes.
+- I optimised the images and added responsive WebP versions to reduce how much image data the page loads.
+- I moved Montserrat and Font Awesome into the project so the site loads its fonts and icons locally. Browser checks confirmed they loaded successfully.
+
 ## Final Playwright checks
 
 On 11 December 2026, I used Copilot and Playwright to check the desktop and mobile layouts. I tested the timetable filters, the demo booking form, the keyboard controls and both contact buttons. I also checked that the fonts and icons loaded from the project folder. These checks passed.
